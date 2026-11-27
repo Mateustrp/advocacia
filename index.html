@@ -1,359 +1,296 @@
 <!doctype html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
-    <title>FCF Advogados | Advocacia estratégica e institucional</title>
-    <meta name="description" content="FCF Advogados: atuação jurídica técnica, próxima e responsável para pessoas físicas e empresas." />
-    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport" />
-
-    <link rel="icon" href="assets/img/favicon.ico" />
-    <link href="assets/css/bootstrap.css" rel="stylesheet" />
-    <link href="assets/css/rubick.css" rel="stylesheet" />
-
-    <link href="assets/css/fonts/pe-icon-7-stroke.css" rel="stylesheet">
-    <link href="assets/css/fonts/Rubik-Fonts.css" rel="stylesheet" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'self'">
+    <meta name="referrer" content="no-referrer">
+    <title>FCF Advogados | Advocacia consultiva e contenciosa</title>
+    <meta name="description" content="Conheça o FCF Advogados e sua atuação em Direito Civil, Empresarial, Trabalhista, de Família e Sucessões e Imobiliário.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="FCF Advogados">
+    <meta property="og:title" content="FCF Advogados | Advocacia consultiva e contenciosa">
+    <meta property="og:description" content="Conheça o FCF Advogados e sua atuação em Direito Civil, Empresarial, Trabalhista, de Família e Sucessões e Imobiliário.">
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon.png">
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script src="assets/js/navigation.js" defer></script>
+    <script src="assets/js/sections.js" defer></script>
 </head>
 
-<body id="skrollr-body">
-    <div class="loading fcf-loading">
-        <div class="loading-container">
-            <img class="loader fcf-loader-logo" src="assets/img/logo-fcf-advogados.png" alt="FCF Advogados" />
-            <p>Carregando FCF Advogados...</p>
-        </div>
-    </div>
+<body id="top">
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
-    <nav class="navbar navbar-default navbar-transparent navbar-fixed-top fcf-navbar" role="navigation">
-        <div class="container">
-            <div class="navbar-header">
-                <button id="menu-toggle" type="button" class="navbar-toggle" data-toggle="collapse" data-target="#site-menu">
-                    <span class="sr-only">Abrir navegação</span>
-                    <span class="icon-bar bar1"></span>
-                    <span class="icon-bar bar2"></span>
-                    <span class="icon-bar bar3"></span>
-                </button>
-                <a href="" data-scroll="true" data-id="#top" class="navbar-brand fcf-brand">
-                    <img src="assets/img/fcf-logo.svg" alt="FCF Advogados" />
-                </a>
-            </div>
-            <div id="site-menu" class="navbar-scroll-to collapse navbar-collapse">
-                <ul class="nav navbar-nav navbar-right">
-                    <li>
-                        <a href="" data-scroll="true" data-id="#whoWeAre" class="active">O Escritório</a>
-                    </li>
-                    <li>
-                        <a href="" data-scroll="true" data-id="#practice">Áreas de Atuação</a>
-                    </li>
-                    <li>
-                        <a href="" data-scroll="true" data-id="#team">Profissionais</a>
-                    </li>
-                    <li>
-                        <a href="" data-scroll="true" data-id="#values">Princípios</a>
-                    </li>
-                    <li>
-                        <a href="" data-scroll="true" data-id="#contact">Contato</a>
-                    </li>
-                    <li class="nav-cta">
-                        <a href="" data-scroll="true" data-id="#contact" class="btn btn-fcf btn-fcf-small">Fale Conosco</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <div class="wrapper" id="top">
-        <div class="section section-header fcf-hero">
-            <div class="parallax pattern-image fcf-hero-media">
-                <img src="assets/img/advogados/web/111A2953.jpg" alt="Equipe FCF Advogados em retrato institucional" />
-                <div class="fcf-hero-overlay"></div>
-                <div class="container">
-                    <div class="content content-with-opacity fcf-hero-content">
-                        <span class="fcf-eyebrow">FCF Advogados</span>
-                        <h1>Advocacia estratégica, próxima e comprometida com cada caso.</h1>
-                        <p>O FCF Advogados atua com atendimento personalizado, análise técnica e condução responsável de demandas jurídicas para pessoas físicas e empresas.</p>
-                        <div class="fcf-hero-actions">
-                            <a href="" data-scroll="true" data-id="#contact" class="btn btn-fcf">Falar com o escritório</a>
-                            <a href="" data-scroll="true" data-id="#practice" class="btn btn-fcf-outline">Conhecer áreas de atuação</a>
-                        </div>
-                        <div class="fcf-hero-note">Atuação técnica, ética e personalizada</div>
-                    </div>
-                </div>
-            </div>
-            <a href="" data-scroll="true" data-id="#whoWeAre" class="scroll-arrow hidden-xs hidden-sm">
-                <span aria-hidden="true">&#8595;</span>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="brand">
+                <img src="assets/images/logo-fcf.svg" alt="FCF Advogados" width="630" height="120">
             </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden>
+                <span>Menu</span>
+                <svg class="icon menu-open-icon" aria-hidden="true"><use href="assets/images/icons.svg#menu"></use></svg>
+                <svg class="icon menu-close-icon" aria-hidden="true"><use href="assets/images/icons.svg#close"></use></svg>
+            </button>
+            <nav id="site-menu" class="site-nav" aria-label="Navegação principal">
+                <div class="menu-links">
+                    <a href="#whoWeAre">O escritório</a>
+                    <a href="#team">Profissionais</a>
+                    <a href="#practice">Áreas de atuação</a>
+                    <a href="#values">Princípios</a>
+                </div>
+                <a href="#contact" class="button menu-contact">Contato</a>
+            </nav>
         </div>
+    </header>
 
-        <div class="section fcf-office" id="whoWeAre">
-            <div class="container">
-                <div class="row fcf-split-row">
-                    <div class="col-md-6">
-                        <div class="fcf-section-copy add-animation animation-1">
-                            <span class="fcf-section-kicker">O Escritório</span>
-                            <h2>Atuação jurídica técnica, próxima e responsável.</h2>
-                            <p>O FCF Advogados nasceu com o compromisso de oferecer uma atuação jurídica técnica, próxima e responsável. Nosso trabalho é pautado pela ética, pela escuta atenta e pela construção de soluções adequadas à realidade de cada cliente.</p>
-                            <p>Atuamos de forma estratégica, buscando compreender o contexto de cada demanda para oferecer orientação clara, segura e eficiente.</p>
-                            <div class="fcf-signature-line"></div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <figure class="fcf-office-image add-animation animation-2">
-                            <img src="assets/img/advogados/web/111A3049.jpg" alt="Equipe FCF Advogados em reunião no escritório" />
-                        </figure>
-                    </div>
+    <main id="conteudo" tabindex="-1">
+        <section class="hero" aria-labelledby="hero-title">
+            <img class="hero-image"
+                src="assets/images/equipe-960.webp"
+                srcset="assets/images/equipe-480.webp 480w, assets/images/equipe-640.webp 640w, assets/images/equipe-960.webp 960w, assets/images/equipe-1600.webp 1600w"
+                sizes="(max-width: 767px) 100vw, (max-width: 960px) 960px, 100vw"
+                width="1600" height="1067" fetchpriority="high"
+                alt="Equipe FCF Advogados em retrato institucional">
+            <div class="container hero-content">
+                <h1 id="hero-title">FCF Advogados</h1>
+                <p>Advocacia consultiva e contenciosa para pessoas físicas e empresas, com atendimento personalizado, análise técnica e condução responsável de demandas jurídicas.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="button">Contato do escritório</a>
+                    <a href="#practice" class="button button-outline">Áreas de atuação</a>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <div class="section fcf-practice" id="practice">
-            <div class="container">
-                <div class="text-area">
-                    <div class="title add-animation">
-                        <span class="fcf-section-kicker">Áreas de Atuação</span>
-                        <h2>Orientação jurídica com clareza e critério técnico.</h2>
+        <section class="section" id="whoWeAre" aria-labelledby="office-title" tabindex="-1">
+            <div class="container office-grid">
+                <div class="section-copy">
+                    <h2 id="office-title">O escritório</h2>
+                    <p>O FCF Advogados nasceu com o compromisso de oferecer uma atuação jurídica técnica, próxima e responsável. Nosso trabalho é pautado pela ética, pela escuta atenta e pela construção de soluções adequadas à realidade de cada cliente.</p>
+                    <p>Na atuação consultiva, a orientação pode envolver a revisão de documentos e a análise de riscos antes de uma decisão. Quando já existe um conflito, avaliamos o contexto e os caminhos disponíveis para conduzir a demanda.</p>
+                    <p><a class="text-link" href="#atendimento">Como funciona o atendimento</a></p>
+                </div>
+                <section class="office-team" id="team" aria-labelledby="team-title" tabindex="-1">
+                    <h3 id="team-title">Profissionais</h3>
+                    <img
+                        src="assets/images/escritorio-800.webp"
+                        srcset="assets/images/escritorio-480.webp 480w, assets/images/escritorio-800.webp 800w, assets/images/escritorio-1200.webp 1200w"
+                        sizes="(max-width: 767px) calc(100vw - 32px), (max-width: 1200px) 46vw, 536px"
+                        width="800" height="534" loading="lazy" decoding="async"
+                        alt="Equipe FCF Advogados reunida no escritório">
+                </section>
+            </div>
+        </section>
+
+        <section class="section section-warm" id="practice" aria-labelledby="practice-title" tabindex="-1">
+            <div class="container" data-carousel>
+                <div class="carousel-header">
+                    <div class="section-heading">
+                        <h2 id="practice-title">Áreas de atuação</h2>
                         <p>Atuação consultiva e contenciosa em áreas essenciais para pessoas físicas, famílias e empresas.</p>
                     </div>
-                </div>
-                <div class="row fcf-card-grid">
-                    <div class="col-md-4 col-sm-6">
-                        <article class="fcf-area-card add-animation animation-1">
-                            <span>01</span>
-                            <h3>Direito Civil</h3>
-                            <p>Contratos, responsabilidade civil, cobranças, indenizações e demandas patrimoniais.</p>
-                        </article>
-                    </div>
-                    <div class="col-md-4 col-sm-6">
-                        <article class="fcf-area-card add-animation animation-2">
-                            <span>02</span>
-                            <h3>Direito Empresarial</h3>
-                            <p>Apoio jurídico para empresas, contratos, relações comerciais e prevenção de riscos.</p>
-                        </article>
-                    </div>
-                    <div class="col-md-4 col-sm-6">
-                        <article class="fcf-area-card add-animation animation-3">
-                            <span>03</span>
-                            <h3>Direito Trabalhista</h3>
-                            <p>Atuação consultiva e contenciosa em relações de trabalho.</p>
-                        </article>
-                    </div>
-                    <div class="col-md-4 col-sm-6">
-                        <article class="fcf-area-card add-animation animation-1">
-                            <span>04</span>
-                            <h3>Direito de Família e Sucessões</h3>
-                            <p>Inventários, divórcios, guarda, alimentos e planejamento sucessório.</p>
-                        </article>
-                    </div>
-                    <div class="col-md-4 col-sm-6">
-                        <article class="fcf-area-card add-animation animation-2">
-                            <span>05</span>
-                            <h3>Direito Imobiliário</h3>
-                            <p>Regularização, contratos, locações, compra e venda e disputas imobiliárias.</p>
-                        </article>
+                    <div class="carousel-controls" role="group" aria-label="Navegar pelas áreas de atuação" hidden>
+                        <button class="carousel-arrow" type="button" data-step="-1" aria-controls="practice-track" aria-label="Áreas anteriores">
+                            <svg class="icon icon-back" aria-hidden="true"><use href="assets/images/icons.svg#arrow-right"></use></svg>
+                        </button>
+                        <button class="carousel-arrow" type="button" data-step="1" aria-controls="practice-track" aria-label="Próximas áreas">
+                            <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#arrow-right"></use></svg>
+                        </button>
                     </div>
                 </div>
+                <div class="carousel-track" id="practice-track" role="group" aria-label="Áreas de atuação">
+                    <article class="card">
+                        <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#scale"></use></svg></span>
+                        <h3>Direito Civil</h3>
+                        <p>Elaboração e revisão de contratos, orientação em cobranças e análise de questões de responsabilidade civil, indenizações e patrimônio.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#briefcase"></use></svg></span>
+                        <h3>Direito Empresarial</h3>
+                        <p>Assessoria para revisar contratos com fornecedores e parceiros, organizar relações comerciais e identificar riscos jurídicos nas decisões da empresa.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#work"></use></svg></span>
+                        <h3>Direito Trabalhista</h3>
+                        <p>Orientação sobre contratos e relações de trabalho, avaliação de riscos e acompanhamento de conflitos trabalhistas.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#people"></use></svg></span>
+                        <h3>Direito de Família e Sucessões</h3>
+                        <p>Orientação em divórcios, guarda e pensão alimentícia, além de acompanhamento de inventários e planejamento da sucessão do patrimônio.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#building"></use></svg></span>
+                        <h3>Direito Imobiliário</h3>
+                        <p>Análise de contratos de locação, compra e venda, orientação sobre regularização de imóveis e acompanhamento de disputas imobiliárias.</p>
+                    </article>
+                </div>
+                <progress class="carousel-progress" aria-hidden="true" hidden></progress>
             </div>
-        </div>
+        </section>
 
-        <div class="section section-team-2 fcf-team" id="team">
-            <div class="container">
-                <div class="text-area">
-                    <div class="title add-animation">
-                        <span class="fcf-section-kicker">Profissionais</span>
-                        <h2>Equipe preparada para conduzir demandas com responsabilidade.</h2>
-                        <p>Profissionais com atuação técnica, escuta atenta e compromisso com uma comunicação clara em cada etapa.</p>
-                    </div>
-                </div>
-                <div class="row fcf-professional-grid">
-                    <div class="col-md-4 col-sm-6">
-                        <article class="fcf-professional-card add-animation animation-1">
-                            <div class="fcf-professional-photo">
-                                <img alt="Profissional FCF Advogados" loading="lazy" src="assets/img/advogados/web/111A2876.jpg" />
-                            </div>
-                            <div class="fcf-professional-info">
-                                <span>Advocacia consultiva e contenciosa</span>
-                                <h3>Nome do profissional</h3>
-                                <p class="fcf-oab">Advogado | OAB/SP 000.000</p>
-                                <p class="fcf-area">Direito Civil e Empresarial</p>
-                                <p>Atuação voltada à análise técnica de contratos, relações patrimoniais e orientação preventiva.</p>
-                                <a href="" data-scroll="true" data-id="#contact">Conhecer profissional</a>
-                            </div>
-                        </article>
-                    </div>
-                    <div class="col-md-4 col-sm-6">
-                        <article class="fcf-professional-card add-animation animation-2">
-                            <div class="fcf-professional-photo">
-                                <img alt="Profissional FCF Advogados" loading="lazy" src="assets/img/advogados/web/111A2748.jpg" />
-                            </div>
-                            <div class="fcf-professional-info">
-                                <span>Atendimento jurídico personalizado</span>
-                                <h3>Nome do profissional</h3>
-                                <p class="fcf-oab">Advogado | OAB/SP 000.000</p>
-                                <p class="fcf-area">Direito Trabalhista e Imobiliário</p>
-                                <p>Condução responsável de demandas consultivas e contenciosas, com foco em clareza e organização.</p>
-                                <a href="" data-scroll="true" data-id="#contact">Conhecer profissional</a>
-                            </div>
-                        </article>
-                    </div>
-                    <div class="col-md-4 col-sm-6">
-                        <article class="fcf-professional-card add-animation animation-3">
-                            <div class="fcf-professional-photo">
-                                <img alt="Profissional FCF Advogados" loading="lazy" src="assets/img/advogados/web/111A2885.jpg" />
-                            </div>
-                            <div class="fcf-professional-info">
-                                <span>Planejamento e estratégia jurídica</span>
-                                <h3>Nome do profissional</h3>
-                                <p class="fcf-oab">Advogado | OAB/SP 000.000</p>
-                                <p class="fcf-area">Família, Sucessões e Civil</p>
-                                <p>Atuação próxima em demandas familiares e patrimoniais, com atenção ao contexto de cada cliente.</p>
-                                <a href="" data-scroll="true" data-id="#contact">Conhecer profissional</a>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="section fcf-principles" id="values">
-            <div class="container">
-                <div class="text-area">
-                    <div class="title add-animation">
-                        <span class="fcf-section-kicker">Princípios de Atuação</span>
-                        <h2>Conduta profissional, responsabilidade e postura técnica.</h2>
+        <section class="section section-white" id="values" aria-labelledby="values-title" tabindex="-1">
+            <div class="container" data-carousel>
+                <div class="carousel-header">
+                    <div class="section-heading">
+                        <h2 id="values-title">Princípios de atuação</h2>
                         <p>Diretrizes que orientam o atendimento e a condução das demandas confiadas ao escritório.</p>
                     </div>
+                    <div class="carousel-controls" role="group" aria-label="Navegar pelos princípios" hidden>
+                        <button class="carousel-arrow" type="button" data-step="-1" aria-controls="values-track" aria-label="Princípios anteriores">
+                            <svg class="icon icon-back" aria-hidden="true"><use href="assets/images/icons.svg#arrow-right"></use></svg>
+                        </button>
+                        <button class="carousel-arrow" type="button" data-step="1" aria-controls="values-track" aria-label="Próximos princípios">
+                            <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#arrow-right"></use></svg>
+                        </button>
+                    </div>
                 </div>
-                <div class="row fcf-principle-grid">
-                    <div class="col-md-3 col-sm-6">
-                        <article class="fcf-principle-card add-animation animation-1">
-                            <span>01</span>
-                            <h3>Ética</h3>
-                            <p>Atuação pautada por responsabilidade profissional, sigilo, respeito e observância das normas da advocacia.</p>
-                        </article>
-                    </div>
-                    <div class="col-md-3 col-sm-6">
-                        <article class="fcf-principle-card add-animation animation-2">
-                            <span>02</span>
-                            <h3>Integridade</h3>
-                            <p>Comunicação transparente, análise honesta dos cenários e condução cuidadosa de cada demanda.</p>
-                        </article>
-                    </div>
-                    <div class="col-md-3 col-sm-6">
-                        <article class="fcf-principle-card add-animation animation-3">
-                            <span>03</span>
-                            <h3>Excelência</h3>
-                            <p>Estudo técnico, atualização constante e atenção aos detalhes na construção de cada orientação jurídica.</p>
-                        </article>
-                    </div>
-                    <div class="col-md-3 col-sm-6">
-                        <article class="fcf-principle-card add-animation animation-4">
-                            <span>04</span>
-                            <h3>Compromisso</h3>
-                            <p>Escuta próxima, acompanhamento responsável e dedicação à realidade apresentada por cada cliente.</p>
-                        </article>
+                <div class="carousel-track" id="values-track" role="group" aria-label="Princípios de atuação">
+                    <article class="card">
+                        <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#shield"></use></svg></span>
+                        <h3>Ética</h3>
+                        <p>Atuação pautada por responsabilidade profissional, sigilo, respeito e observância das normas da advocacia.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#compass"></use></svg></span>
+                        <h3>Integridade</h3>
+                        <p>Comunicação transparente, análise honesta dos cenários e condução cuidadosa de cada demanda.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#spark"></use></svg></span>
+                        <h3>Excelência</h3>
+                        <p>Estudo técnico, atualização constante e atenção aos detalhes na construção de cada orientação jurídica.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#link"></use></svg></span>
+                        <h3>Compromisso</h3>
+                        <p>Escuta próxima, acompanhamento responsável e dedicação à realidade apresentada por cada cliente.</p>
+                    </article>
+                </div>
+                <progress class="carousel-progress" aria-hidden="true" hidden></progress>
+            </div>
+        </section>
+
+        <section class="section section-warm" id="atendimento" aria-labelledby="atendimento-title" tabindex="-1">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="atendimento-title">Como funciona o atendimento</h2>
+                    <p>Do primeiro contato à definição dos próximos passos, veja o que pode ajudar na conversa com o escritório.</p>
+                </div>
+                <ol class="service-steps">
+                    <li>
+                        <h3>Primeiro contato</h3>
+                        <p>Conte brevemente o que aconteceu ou qual decisão você precisa tomar. Se já existe um prazo ou uma reunião marcada, informe a data.</p>
+                    </li>
+                    <li>
+                        <h3>Conversa inicial</h3>
+                        <p>No atendimento, conversamos sobre o contexto e seu objetivo. Contratos, notificações e outros documentos relevantes podem ajudar a entender a situação.</p>
+                    </li>
+                    <li>
+                        <h3>Próximos passos</h3>
+                        <p>Com o contexto da demanda, avaliamos as opções e os pontos que ainda precisam ser esclarecidos antes de definir o trabalho.</p>
+                    </li>
+                </ol>
+                <div class="service-faq">
+                    <h3>Dúvidas frequentes</h3>
+                    <div class="faq-list">
+                        <details>
+                            <summary>Posso buscar orientação antes de surgir um conflito?</summary>
+                            <p>Sim. A atuação consultiva pode ajudar a revisar um contrato antes da assinatura ou a entender os riscos de uma decisão pessoal ou empresarial.</p>
+                        </details>
+                        <details>
+                            <summary>Preciso saber qual é a área do meu caso?</summary>
+                            <p>Basta descrever a situação com suas palavras. Se tiver dúvida sobre a área, você pode deixar o assunto em branco no formulário.</p>
+                        </details>
+                        <details>
+                            <summary>Preciso encaminhar documentos no primeiro contato?</summary>
+                            <p>Um resumo é suficiente para iniciar a conversa. Aguarde a orientação do escritório sobre quais documentos reunir e como compartilhá-los.</p>
+                        </details>
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <div class="section section-contact-2 fcf-contact" id="contact">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-5">
-                        <div class="fcf-contact-intro add-animation animation-1">
-                            <span class="fcf-section-kicker">Contato</span>
-                            <h2>Fale com o FCF Advogados</h2>
-                            <p>Envie sua mensagem para que o escritório possa compreender o contexto da demanda e indicar o melhor encaminhamento inicial.</p>
-                            <div class="fcf-contact-actions">
-                                <a href="#" class="btn btn-fcf">WhatsApp do escritório</a>
-                                <a href="mailto:contato@fcfadvogados.com.br" class="fcf-contact-link">contato@fcfadvogados.com.br</a>
+        <section class="section contact-section" id="contact" aria-labelledby="contact-title" tabindex="-1" data-whatsapp-number="">
+            <div class="container contact-layout">
+                <div class="contact-info">
+                    <h2 id="contact-title">Fale com o escritório</h2>
+                    <p>Conte como podemos ajudar ou solicite um agendamento.</p>
+                    <div class="contact-channels">
+                        <a class="contact-channel contact-email" href="mailto:contato@fcfadvogados.com.br">
+                            <span class="contact-channel-icon"><svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#mail"></use></svg></span>
+                            <span><strong>E-mail</strong><span class="channel-detail">contato@fcfadvogados.com.br</span></span>
+                        </a>
+                        <a class="contact-channel whatsapp-link" data-whatsapp>
+                            <span class="contact-channel-icon whatsapp-icon"><svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#whatsapp"></use></svg></span>
+                            <span><strong>WhatsApp</strong><span class="channel-detail">Canal em configuração</span></span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" method="post" aria-labelledby="contact-form-title">
+                    <h3 id="contact-form-title">Escreva sua mensagem</h3>
+                    <fieldset disabled>
+                        <legend class="visually-hidden">Dados de contato</legend>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="contact-name">Nome</label>
+                                <input id="contact-name" name="name" autocomplete="name" maxlength="100" pattern=".*\S.*" required>
                             </div>
-                            <div class="fcf-contact-details">
-                                <div>
-                                    <strong>Telefone</strong>
-                                    <span>(00) 00000-0000</span>
-                                </div>
-                                <div>
-                                    <strong>Endereço</strong>
-                                    <span>Endereço do escritório</span>
-                                </div>
-                                <div>
-                                    <strong>Atendimento</strong>
-                                    <span>Com agendamento prévio</span>
-                                </div>
+                            <div class="form-field">
+                                <label for="contact-email">E-mail</label>
+                                <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
                             </div>
                         </div>
-                    </div>
-                    <div class="col-md-7">
-                        <form class="fcf-contact-form add-animation animation-2" action="#" method="post">
-                            <div class="row">
-                                <div class="col-sm-6">
-                                    <div class="form-group">
-                                        <label for="name">Nome</label>
-                                        <input id="name" name="name" type="text" placeholder="Seu nome completo" class="form-control">
-                                    </div>
-                                </div>
-                                <div class="col-sm-6">
-                                    <div class="form-group">
-                                        <label for="email">E-mail</label>
-                                        <input id="email" name="email" type="email" placeholder="seuemail@exemplo.com" class="form-control">
-                                    </div>
-                                </div>
-                                <div class="col-sm-6">
-                                    <div class="form-group">
-                                        <label for="phone">Telefone</label>
-                                        <input id="phone" name="phone" type="tel" placeholder="(00) 00000-0000" class="form-control">
-                                    </div>
-                                </div>
-                                <div class="col-sm-6">
-                                    <div class="form-group">
-                                        <label for="subject">Assunto</label>
-                                        <input id="subject" name="subject" type="text" placeholder="Tema da mensagem" class="form-control">
-                                    </div>
-                                </div>
-                                <div class="col-sm-12">
-                                    <div class="form-group">
-                                        <label for="message">Mensagem</label>
-                                        <textarea id="message" name="message" class="form-control" placeholder="Descreva brevemente sua demanda" rows="7"></textarea>
-                                    </div>
-                                    <button type="submit" class="btn btn-fcf fcf-submit">Enviar mensagem</button>
-                                </div>
+                        <div class="form-field">
+                            <label for="contact-topic">Assunto <span class="field-optional">(opcional)</span></label>
+                            <select id="contact-topic" name="topic">
+                                <option value="">Selecione um assunto</option>
+                                <option>Direito Civil</option>
+                                <option>Direito Empresarial</option>
+                                <option>Direito Trabalhista</option>
+                                <option>Direito de Família e Sucessões</option>
+                                <option>Direito Imobiliário</option>
+                                <option>Outro assunto</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="contact-message">Mensagem</label>
+                            <textarea id="contact-message" name="message" rows="4" maxlength="700" required aria-describedby="contact-note"></textarea>
+                            <div class="message-meta">
+                                <p id="contact-note">Reserve documentos e informações sigilosas para o atendimento.</p>
+                                <span class="message-count" aria-hidden="true" hidden></span>
                             </div>
-                        </form>
-                    </div>
-                </div>
+                        </div>
+                        <div class="form-actions">
+                            <button class="button form-submit" type="submit" aria-describedby="form-delivery">Enviar e-mail</button>
+                            <p id="form-delivery">Revise e envie o rascunho no seu aplicativo de e-mail.</p>
+                        </div>
+                    </fieldset>
+                    <noscript><p class="form-note">Para entrar em contato, use o endereço de e-mail do escritório.</p></noscript>
+                    <p class="form-status" role="status"></p>
+                </form>
             </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <img class="footer-logo" src="assets/images/logo-fcf.svg"
+                    alt="FCF Advogados" width="630" height="120" loading="lazy" decoding="async">
+                <nav class="footer-nav" aria-label="Navegação do rodapé">
+                    <a href="#whoWeAre">O Escritório</a>
+                    <a href="#team">Profissionais</a>
+                    <a href="#practice">Áreas de Atuação</a>
+                    <a href="#values">Princípios</a>
+                    <a href="#atendimento">Atendimento</a>
+                    <a href="#contact">Contato</a>
+                </nav>
+            </div>
+            <p class="copyright">&copy; 2026 FCF Advogados. Todos os direitos reservados.</p>
         </div>
-
-        <footer class="footer fcf-footer">
-            <div class="container">
-                <div class="row">
-                    <div class="col-sm-5">
-                        <img src="assets/img/logo-fcf-advogados.png" alt="FCF Advogados" class="fcf-footer-logo" />
-                        <p>Advocacia estratégica, próxima e comprometida com cada caso.</p>
-                    </div>
-                    <div class="col-sm-7">
-                        <nav class="fcf-footer-nav">
-                            <a href="" data-scroll="true" data-id="#whoWeAre">O Escritório</a>
-                            <a href="" data-scroll="true" data-id="#practice">Áreas de Atuação</a>
-                            <a href="" data-scroll="true" data-id="#team">Profissionais</a>
-                            <a href="" data-scroll="true" data-id="#values">Princípios</a>
-                            <a href="" data-scroll="true" data-id="#contact">Contato</a>
-                        </nav>
-                    </div>
-                </div>
-                <div class="fcf-footer-bottom">
-                    <span>&copy; 2026 FCF Advogados. Todos os direitos reservados.</span>
-                </div>
-            </div>
-        </footer>
-    </div>
+    </footer>
+    <a class="whatsapp-float" data-whatsapp href="#contact" aria-label="Ir para as opções de contato">
+        <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#whatsapp"></use></svg>
+    </a>
 </body>
-
-<script src="assets/js/jquery-1.11.2.min.js" type="text/javascript"></script>
-<script src="assets/js/bootstrap.js" type="text/javascript"></script>
-<script type="text/javascript" src="assets/js/jquery.waypoints.min.js"></script>
-<script type="text/javascript" src="assets/js/modernizr.js"></script>
-<script type="text/javascript" src="assets/js/rubick.js"></script>
-
 </html>
